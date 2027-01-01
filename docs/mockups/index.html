@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Полезные привычки — макет первой версии</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="page">
+    <aside class="panel">
+      <h1>Макет первой версии</h1>
+      <p>Кликабельный прототип Android-приложения. Можно пройти обычный путь или открыть нужное состояние слева. Данные живут только в этой странице.</p>
+      <p>Сегодня в макете: суббота, 2 января 2027 года.</p>
+      <h2>Как пройти</h2>
+      <p>Начните с первого запуска. Затем откройте каталог, выберите привычку и запустите челлендж. Отметить день можно на экране «Сегодня».</p>
+      <h2>Сцены</h2>
+      <div class="scene-list" id="scenes"></div>
+    </aside>
+    <main class="stage">
+      <div class="phone" id="phone">
+        <div class="phone-screen" id="screen"></div>
+      </div>
+    </main>
+  </div>
+  <script src="catalog.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
